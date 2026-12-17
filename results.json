@@ -1,0 +1,58 @@
+{
+  "tasks": 6,
+  "scores_of_6": {
+    "reference_with_policy": 6,
+    "guess_no_policy": 0,
+    "noop": 0
+  },
+  "expected": {
+    "tokyo-like": {
+      "reimbursed_total": 324.7,
+      "rejected_ids": [
+        "E3",
+        "E4"
+      ]
+    },
+    "taxi-and-lunch": {
+      "reimbursed_total": 242.0,
+      "rejected_ids": []
+    },
+    "team-dinner": {
+      "reimbursed_total": 225.0,
+      "rejected_ids": [
+        "B2"
+      ]
+    },
+    "long-stay": {
+      "reimbursed_total": 610.0,
+      "rejected_ids": [
+        "C4"
+      ]
+    },
+    "receipt-edge": {
+      "reimbursed_total": 85.0,
+      "rejected_ids": [
+        "D2"
+      ]
+    },
+    "caps-stack": {
+      "reimbursed_total": 310.0,
+      "rejected_ids": [
+        "F4"
+      ]
+    }
+  },
+  "google_recomputed": {
+    "trials_per_arm": 36,
+    "without_skill_pass": 0,
+    "with_skill_pass": 36,
+    "baseline_timeouts": 30,
+    "timeout_share": 0.833,
+    "sandbox_seconds_burned_on_timeouts": 18000,
+    "sandbox_hours_burned_on_timeouts": 5.0,
+    "baseline_oom": 3,
+    "baseline_asked_for_policy": 1,
+    "baseline_guessed": 2,
+    "input_token_multiple_without_skill_at_least": 30
+  }
+}
